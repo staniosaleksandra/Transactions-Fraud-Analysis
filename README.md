@@ -7,7 +7,7 @@
 
 
 ## Cel projektu
-Głównym celem analizy było kompleksowe zbadanie wolumenu transakcji kartowych, profilu kredytowego klientów oraz podatności kanałów płatności na nadużycia finansowe (fraud) i odrzucenia autoryzacji. Dwustronicowy dashboard został zaprojektowany w nowoczesnym, bankowym stylu **"FinTech"** (jasne tło z wyrazistymi akcentami granatu `#1E3A8A`, bursztynu `#D97706` oraz alarmowej czerwieni `#DC2626`), rozdzielając perspektywę zarządczą (*Executive Overview*) oraz operacyjną - poświęconą monitoringowi ryzyka (Risk & Fraud)”.
+Głównym celem analizy było kompleksowe zbadanie wolumenu transakcji kartowych, profilu kredytowego klientów oraz podatności kanałów płatności na nadużycia finansowe (fraud) i odrzucenia autoryzacji. Dwustronicowy dashboard został zaprojektowan w sposób informatywny, rozdzielając perspektywę zarządczą (*Executive Overview*) oraz operacyjną - poświęconą monitoringowi ryzyka (Risk & Fraud)”.
 
 ---
 
